@@ -1,0 +1,6 @@
+{
+  "name": "Bvse's Whimsical Cinema",
+  "description": "A private, personal movie archive of her favorite films.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

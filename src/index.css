@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+    scroll-behavior: smooth;
+  }
+
+  :root {
+    --color-tangerine: #F08C21;
+    --color-butter: #F2D88F;
+    --color-blush: #E36888;
+    --color-sea: #6698CC;
+    --color-matcha: #B4B534;
+    --color-cream-100: #FDFBF7;
+    --color-cream-200: #FAF6EE;
+    --color-cream-300: #F3ECE0;
+    --color-cinematic-950: #100F0E;
+    --color-cinematic-900: #171513;
+    --color-cinematic-850: #201D1A;
+    --color-cinematic-800: #2C2824;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #12100E;
+    color: #F8F5EE;
+    background-image: 
+      radial-gradient(circle at 15% 15%, rgba(240, 140, 33, 0.035) 0%, transparent 40%),
+      radial-gradient(circle at 85% 80%, rgba(227, 104, 136, 0.03) 0%, transparent 45%),
+      radial-gradient(circle at 50% 50%, rgba(242, 216, 143, 0.02) 0%, transparent 60%);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Glass Antiqua', 'DM Serif Display', Georgia, serif;
+  }
+
+  .font-handwriting {
+    font-family: 'Caveat', cursive;
+  }
+
+  .font-serif-vintage {
+    font-family: 'DM Serif Display', 'Glass Antiqua', Georgia, serif;
+  }
+}
+
+/* Subtle paper and sticker textures */
+.paper-warm {
+  background-color: #FAF6EE;
+  color: #201D1A;
+}
+
+.paper-card {
+  background-color: #1B1815;
+  border-color: #2C2722;
+}
+
+.scrapbook-tape {
+  position: relative;
+}
+
+.scrapbook-tape::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-1.5deg);
+  width: 50px;
+  height: 16px;
+  background-color: rgba(242, 216, 143, 0.45);
+  backdrop-filter: blur(1px);
+  border: 1px dashed rgba(240, 140, 33, 0.35);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+  pointer-events: none;
+}
+
+/* Custom scrollbars with warm amber accents */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #141210;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2E2924;
+  border-radius: 4px;
+  border: 1px solid #3D3730;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #F08C21;
+}
